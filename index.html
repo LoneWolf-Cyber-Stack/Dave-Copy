@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ZecArena</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              zec: {
+                gold: '#F4B728',
+                dark: '#1A1A1A',
+                black: '#000000',
+                gray: '#2D2D2D',
+                accent: '#FFE68D'
+              }
+            },
+            fontFamily: {
+              mono: ['ui-monospace', 'SFMono-Regular', 'Menlo', 'Monaco', 'Consolas', 'monospace'],
+            },
+            animation: {
+              'pulse-slow': 'pulse 3s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+              'float': 'float 6s ease-in-out infinite',
+            },
+            keyframes: {
+              float: {
+                '0%, 100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-10px)' },
+              }
+            }
+          },
+        },
+      };
+    </script>
+    <style>
+      body {
+        background-color: #050505;
+        color: #ffffff;
+        font-family: system-ui, -apple-system, sans-serif;
+      }
+      /* Glassmorphism utilities */
+      .glass {
+        background: rgba(30, 30, 30, 0.6);
+        backdrop-filter: blur(12px);
+        border: 1px solid rgba(244, 183, 40, 0.1);
+      }
+      .glass-panel {
+        background: linear-gradient(145deg, rgba(20,20,20,0.9), rgba(10,10,10,0.95));
+        border: 1px solid rgba(255,255,255,0.05);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.5);
+      }
+      .neon-text {
+        text-shadow: 0 0 10px rgba(244, 183, 40, 0.5);
+      }
+      .neon-border {
+        box-shadow: 0 0 15px rgba(244, 183, 40, 0.2);
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "react-router-dom": "https://aistudiocdn.com/react-router-dom@^7.9.6"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
